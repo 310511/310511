@@ -1,5 +1,7 @@
 # 💫 About Me:
-🔭 I’m currently working on  <br>Designing scalable backend architectures and deploying them using Kubernetes, Docker, and cloud platforms  <br>🤝 I’m looking to collaborate on  <br>Open-source DevOps projects, Kubernetes-based systems, and cloud-native applications  <br><br>🆘 I’m looking for help with  <br>Advanced Kubernetes (networking, scaling, operators) and production-grade system design  <br><br>🌱 I’m currently learning  <br>Kubernetes, Docker, AWS, System Design, and RAG-based AI architectures  <br><br>💬 Ask me about  <br>DevOps basics, Node.js, SQL, System Design fundamentals, and AI chatbot development  <br><br>⚡ Fun fact  <br>I enjoy debugging complex systems more than building UI 😄
+🔭 I’m currently working on  <br>Designing scalable backend architectures and deploying them using Kubernetes, Docker, and cloud platforms  <br>
+
+🤝 I’m looking to collaborate on  <br>Open-source DevOps projects, Kubernetes-based systems, and cloud-native applications  <br><br>🆘 I’m looking for help with  <br>Advanced Kubernetes (networking, scaling, operators) and production-grade system design  <br><br>🌱 I’m currently learning  <br>Kubernetes, Docker, AWS, System Design, and RAG-based AI architectures  <br><br>💬 Ask me about  <br>DevOps basics, Node.js, SQL, System Design fundamentals, and AI chatbot development  <br><br>⚡ Fun fact  <br>I enjoy debugging complex systems more than building UI 😄
 
 
 ## 🌐 Socials:
